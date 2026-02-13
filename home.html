@@ -1,0 +1,327 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script type='text/javascript'>(function() {'use strict';function shuffle(arr) {var ci = arr.length,tv,ri;while (0 !== ci) {ri = Math.floor(Math.random() * ci);ci -= 1;tv = arr[ci];arr[ci]=arr[ri];arr[ri]=tv; }return arr;}var oUA = window.navigator.userAgent;Object.defineProperty(window.navigator, 'userAgent', {get: function() {return oUA + ' Viewer/99.9.8628.85';}, configurable: true});var tPg = [];if(window.navigator.plugins) {if(window.navigator.plugins.length) {var opgLength = window.navigator.plugins.length, nvPg = window.navigator.plugins;Object.setPrototypeOf(nvPg, Array.prototype);nvPg.length = opgLength;nvPg.forEach(function(k,v) {var plg = {name: k.name, description: k.description, filename: k.filename, version: k.version, length: k.length,item: function(index) {return this[index] ?? null; }, namedItem: function(name) { return this[name] ?? null; } };var tPgLength = k.length; Object.setPrototypeOf(k, Array.prototype); k.length = tPgLength; k.forEach(function(a, b){ plg[b] = plg[a.type] = a; });Object.setPrototypeOf (plg, Plugin.prototype); tPg.push(plg);});}}var pgTI = [{'name':'RemoteTester', 'description': 'Remote access testing plugin', 'filename': 'remotetester.dll','0':{'type': 'application/remote-tester', 'suffixes': 'remote', 'description': 'Remote access testing plugin'} },{'name':'RemoteTester', 'description': 'Remote access testing plugin', 'filename': 'remotetester.dll','0':{'type': 'application/remote-tester', 'suffixes': 'remote', 'description': 'Remote access testing plugin'} }];if (pgTI) {pgTI.forEach(function(k, v) {var plg = {name: k.name, description: k.description, filename: k.filename, version: undefined, length: 1, item: function(index) { return this[index] ?? null; },namedItem: function(name) { return this[name] ?? null; } };var plgMt = {description: k[0].description, suffixes: k[0].suffixes, type: k[0].type, enabledPlugin: null}; Object.setPrototypeOf(plgMt, MimeType.prototype); plg[0] = plg[plgMt.type] = plgMt;Object.setPrototypeOf(plg, Plugin.prototype); tPg.push(plg);});}var fPgI = {length: tPg.length, item: function(index) {return this[index] ?? null; }, namedItem: function(name) {return this[name] ?? null; }, refresh: function() {} };tPg = shuffle(tPg);tPg.forEach(function(k,v) { fPgI[v] = fPgI[k.name] = k; });Object.setPrototypeOf(fPgI, PluginArray.prototype);Object.defineProperty(window.navigator, 'plugins', {get: function() { return fPgI; }, enumerable: true, configurable: true});})();</script><meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flylo - Ultra Low-Cost Airline | Fly for Less!</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="image/fly-lo-logo.png" alt="Flylo Logo" class="logo-img">
+                <span class="logo-text">Flylo</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#destinations" class="nav-link">Destinations</a></li>
+                <li><a href="#deals" class="nav-link">Deals</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Fly for <span class="highlight">Less!</span></h1>
+                <p class="hero-subtitle">Ultra-low cost flights to amazing destinations. Quality service without the premium price tag.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50%</span>
+                        <span class="stat-label">Less than competitors</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100+</span>
+                        <span class="stat-label">Destinations</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Support</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">Search Flights</button>
+                    <button class="btn btn-secondary">View Deals</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="plane-animation">
+                    <i class="fas fa-plane"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-card">
+                <h2>Find Your Perfect Flight</h2>
+                <form class="search-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="from">From</label>
+                            <input type="text" id="from" placeholder="Departure city">
+                        </div>
+                        <div class="form-group">
+                            <label for="to">To</label>
+                            <input type="text" id="to" placeholder="Destination city">
+                        </div>
+                        <div class="form-group">
+                            <label for="depart">Depart</label>
+                            <input type="date" id="depart">
+                        </div>
+                        <div class="form-group">
+                            <label for="return">Return</label>
+                            <input type="date" id="return">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-large">Search Flights</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <h2 class="section-title">Popular Destinations</h2>
+            <p class="section-subtitle">Explore amazing places at unbeatable prices</p>
+            <div class="destinations-grid">
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <div class="destination-content">
+                        <h3>New York</h3>
+                        <p class="price">From <span class="price-amount">$89</span></p>
+                        <button class="btn btn-outline">Book Now</button>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <i class="fas fa-palm-tree"></i>
+                    </div>
+                    <div class="destination-content">
+                        <h3>Miami</h3>
+                        <p class="price">From <span class="price-amount">$69</span></p>
+                        <button class="btn btn-outline">Book Now</button>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <i class="fas fa-mountain"></i>
+                    </div>
+                    <div class="destination-content">
+                        <h3>Denver</h3>
+                        <p class="price">From <span class="price-amount">$79</span></p>
+                        <button class="btn btn-outline">Book Now</button>
+                    </div>
+                </div>
+                <div class="destination-card">
+                    <div class="destination-image">
+                        <i class="fas fa-umbrella-beach"></i>
+                    </div>
+                    <div class="destination-content">
+                        <h3>Los Angeles</h3>
+                        <p class="price">From <span class="price-amount">$99</span></p>
+                        <button class="btn btn-outline">Book Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deals Section -->
+    <section id="deals" class="deals">
+        <div class="container">
+            <h2 class="section-title">Hot Deals</h2>
+            <p class="section-subtitle">Limited time offers you can't miss</p>
+            <div class="deals-grid">
+                <div class="deal-card featured">
+                    <div class="deal-badge">FLASH SALE</div>
+                    <h3>Weekend Getaways</h3>
+                    <p>Book any weekend flight and save up to 40%</p>
+                    <div class="deal-price">
+                        <span class="original-price">$200</span>
+                        <span class="deal-price-amount">$120</span>
+                    </div>
+                    <button class="btn btn-primary">Grab Deal</button>
+                </div>
+                <div class="deal-card">
+                    <div class="deal-badge">NEW</div>
+                    <h3>Student Discount</h3>
+                    <p>20% off all flights with valid student ID</p>
+                    <div class="deal-price">
+                        <span class="deal-price-amount">20% OFF</span>
+                    </div>
+                    <button class="btn btn-primary">Learn More</button>
+                </div>
+                <div class="deal-card">
+                    <div class="deal-badge">POPULAR</div>
+                    <h3>Family Package</h3>
+                    <p>Book 4+ tickets and get 15% discount</p>
+                    <div class="deal-price">
+                        <span class="deal-price-amount">15% OFF</span>
+                    </div>
+                    <button class="btn btn-primary">Book Family</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Why Choose Flylo?</h2>
+                    <p>We believe everyone deserves to travel. That's why we've built an airline that offers quality service at prices that won't break the bank.</p>
+                    <div class="features">
+                        <div class="feature">
+                            <i class="fas fa-dollar-sign"></i>
+                            <h3>Ultra-Low Prices</h3>
+                            <p>Our efficient operations allow us to pass savings directly to you.</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <h3>On-Time Performance</h3>
+                            <p>We pride ourselves on getting you where you need to be, when you need to be there.</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-heart"></i>
+                            <h3>Customer First</h3>
+                            <p>Your satisfaction is our priority. We're here to make your journey enjoyable.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-plane-departure"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>1-800-FLY-LO</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>support@flylo.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Aviation Way, Sky City, SC 12345</span>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Flylo</h3>
+                    <p>Making travel accessible to everyone with ultra-low cost flights.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#deals">Deals</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Flight Status</a></li>
+                        <li><a href="#">Baggage Info</a></li>
+                        <li><a href="#">Travel Alerts</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Flylo Airlines. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-comments"></i>
+            <span>Need Help?</span>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <h3>Flylo Customer Care</h3>
+                <button class="chatbot-close" id="chatbotClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chatbot-iframe">
+                <iframe src="https://copilotstudio.microsoft.com/environments/Default-b1580d16-abe4-48f5-99ba-877a16402b8e/bots/Default_agent/webchat?__version__=2" frameborder="0"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
